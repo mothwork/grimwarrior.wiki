@@ -1,1 +1,1 @@
-Welcome to the grimwarrior wiki!
+Welcome to the GrimWarrior wiki!
