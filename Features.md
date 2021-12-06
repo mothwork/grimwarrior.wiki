@@ -12,6 +12,7 @@
 * A logged in user can create a new spell
 * A logged in user can update a spell
 * A logged in user can delete a spell
+* A logged in user can change which Grimoire a spell is stored in
 
 ## 4. Grimoires (Notebooks)
 * A logged in user can read all of their created Grimoires
