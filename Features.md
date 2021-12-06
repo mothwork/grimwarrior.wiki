@@ -19,12 +19,7 @@
 * A logged in user can update the name of a Grimoire
 * A logged in user can delete a Grimoire
 
-## 5. Spells in Grimoires
-* A logged in user can read all of the spells in a grimoire
-* A logged in user can add a spell to a grimoire
-* A logged in user can remove a spell from a grimoire 
-
-## 6 .Search 
+## 5. Search 
 * A logged in user can search all spells.
 
 ## Bonus
