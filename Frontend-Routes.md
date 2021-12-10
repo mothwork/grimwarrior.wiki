@@ -1,23 +1,23 @@
-** `/`
+## `/`
 This is the root route, it is only used as a landing.
 
-** `/spells`
+## `/spells`
 This is the home route, it displays all of the users grimoires, and all of their spells with the ability to create new spells and grimoires.
 
-** `/spells/:spellId`
+## `/spells/:spellId`
 This will display the selected spell within the `/spells` route.
 
-** `/grimoires`
+## `/grimoires`
 This just takes the user to spells as well. I need to get rid of this!
 
-** `/grimoires/:grimoireId`
+## `/grimoires/:grimoireId`
 This will take the user to the specific Grimoire and list the spells included in it.
 
-** `/grimoires/:grimoireId/spells/:spellId`
+## `/grimoires/:grimoireId/spells/:spellId`
 This will take the user to the selected spell while within a specific Grimoire. 
 
-** `/login`
+## `/login`
 Takes the user to the login form page
 
-** `/signup
+## `/signup
 Takes the user to the signup form page
