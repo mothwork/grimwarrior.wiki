@@ -20,9 +20,9 @@
 * A logged in user can update the name of a Grimoire
 * A logged in user can delete a Grimoire
 
-## 5. Search 
-* A logged in user can search all spells.
-
 ## Bonus
+
+* Search 
+* A logged in user can search all spells.
 * Tags
 * Protected Tomes
