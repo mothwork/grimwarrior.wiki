@@ -19,5 +19,5 @@ This will take the user to the selected spell while within a specific Grimoire.
 ## `/login`
 Takes the user to the login form page
 
-## `/signup
+## `/signup`
 Takes the user to the signup form page
