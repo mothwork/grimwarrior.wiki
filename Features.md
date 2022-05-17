@@ -4,7 +4,7 @@
 * A registered user can log into the website using either email or username
 * A logged in user can log out of the website
 
-## 2 .Hosting on Heroku
+## 2. Hosting on Heroku
 * It is hosted on Heroku
 
 ## 3. Spells (Notes)
